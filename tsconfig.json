@@ -3,6 +3,7 @@
     "target": "es2017",
     "module": "node16",
     "outDir": "./dist",
+    "declaration": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "strict": true,
