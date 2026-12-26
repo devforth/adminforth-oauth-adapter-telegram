@@ -118,7 +118,7 @@ export default class AdminForthAdapterTelegramOauth2 implements OAuth2Adapter {
       phone: claims.phone_number,
       fullName: claims.name,
       profilePictureUrl: claims.picture,
-      externalUserId: claims.id,
+      externalUserId: claims.id?.toString(),
       meta: {
         username: claims.preferred_username,
       },
